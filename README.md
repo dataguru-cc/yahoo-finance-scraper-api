@@ -2,15 +2,15 @@
 
 Scrape Yahoo Finance with a JSON API. This repo has working Python examples for DataGuru's Yahoo Finance scraper APIs: Yahoo Finance Equity & ETF Quote, Yahoo Finance Financial Statements and Yahoo Finance Valuation & Fundamentals.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0022 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0006 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Yahoo Finance APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Yahoo Finance Equity & ETF Quote](#yahoo-finance-equity-etf-quote) | Scrape equity and ETF quote data from Yahoo Finance including real-time price, change, bid/ask, ranges, volume, and exchange. | $0.0022 | [https://dataguru.cc/apis/yahoo-finance-equity-etf/](https://dataguru.cc/apis/yahoo-finance-equity-etf/) |
-| [Yahoo Finance Financial Statements](#yahoo-finance-financial-statements) | Scrape income statement, balance sheet, and cash flow statement metrics from Yahoo Finance. | $0.0022 | [https://dataguru.cc/apis/yahoo-finance-financials/](https://dataguru.cc/apis/yahoo-finance-financials/) |
-| [Yahoo Finance Valuation & Fundamentals](#yahoo-finance-valuation-fundamentals) | Scrape valuation and fundamental metrics from Yahoo Finance including market cap, trailing/forward P/E, EPS, dividend yield, ex-dividend date, target estimate, and beta. | $0.0022 | [https://dataguru.cc/apis/yahoo-finance-valuation/](https://dataguru.cc/apis/yahoo-finance-valuation/) |
+| [Yahoo Finance Equity & ETF Quote](#yahoo-finance-equity-etf-quote) | Scrape equity and ETF quote data from Yahoo Finance including real-time price, change, bid/ask, ranges, volume, and exchange. | $0.0006 | [https://dataguru.cc/apis/yahoo-finance-equity-etf/](https://dataguru.cc/apis/yahoo-finance-equity-etf/) |
+| [Yahoo Finance Financial Statements](#yahoo-finance-financial-statements) | Scrape income statement, balance sheet, and cash flow statement metrics from Yahoo Finance. | $0.0012 | [https://dataguru.cc/apis/yahoo-finance-financials/](https://dataguru.cc/apis/yahoo-finance-financials/) |
+| [Yahoo Finance Valuation & Fundamentals](#yahoo-finance-valuation-fundamentals) | Scrape valuation and fundamental metrics from Yahoo Finance including market cap, trailing/forward P/E, EPS, dividend yield, ex-dividend date, target estimate, and beta. | $0.0009 | [https://dataguru.cc/apis/yahoo-finance-valuation/](https://dataguru.cc/apis/yahoo-finance-valuation/) |
 
 ## Quick start
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Scrape equity and ETF quote data from Yahoo Finance including real-time price, change, bid/ask, ranges, volume, and exchange.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yahoo-finance/equity-etf`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/yahoo-finance-equity-etf/
 - Documentation: https://dataguru.cc/documentation/yahoo-finance-equity-etf/
@@ -178,7 +178,7 @@ Values are type placeholders from the API's published schema, not real data.
 Scrape income statement, balance sheet, and cash flow statement metrics from Yahoo Finance.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yahoo-finance/financials`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0012 per successful request ($1.20 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/yahoo-finance-financials/
 - Documentation: https://dataguru.cc/documentation/yahoo-finance-financials/
@@ -629,7 +629,7 @@ Values are type placeholders from the API's published schema, not real data.
 Scrape valuation and fundamental metrics from Yahoo Finance including market cap, trailing/forward P/E, EPS, dividend yield, ex-dividend date, target estimate, and beta.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yahoo-finance/valuation`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0009 per successful request ($0.90 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/yahoo-finance-valuation/
 - Documentation: https://dataguru.cc/documentation/yahoo-finance-valuation/

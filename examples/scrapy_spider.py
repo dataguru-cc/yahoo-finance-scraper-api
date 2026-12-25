@@ -1,9 +1,9 @@
 """Yahoo Finance scraper API: Scrapy spider example.
 
 Runs DataGuru's Yahoo Finance APIs and prints the JSON they return:
-  - Yahoo Finance Equity & ETF Quote: $0.0022 per successful request ($2.20 per 1,000)
-  - Yahoo Finance Financial Statements: $0.0022 per successful request ($2.20 per 1,000)
-  - Yahoo Finance Valuation & Fundamentals: $0.0022 per successful request ($2.20 per 1,000)
+  - Yahoo Finance Equity & ETF Quote: $0.0006 per successful request ($0.60 per 1,000)
+  - Yahoo Finance Financial Statements: $0.0012 per successful request ($1.20 per 1,000)
+  - Yahoo Finance Valuation & Fundamentals: $0.0009 per successful request ($0.90 per 1,000)
 
 Setup:
     pip install -r requirements.txt
