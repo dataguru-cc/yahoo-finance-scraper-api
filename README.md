@@ -46,7 +46,7 @@ Scrape equity and ETF quote data from Yahoo Finance including real-time price, c
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yahoo-finance/equity-etf`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/yahoo-finance-equity-etf/
 - Documentation: https://dataguru.cc/documentation/yahoo-finance-equity-etf/
 
@@ -179,7 +179,7 @@ Scrape income statement, balance sheet, and cash flow statement metrics from Yah
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yahoo-finance/financials`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/yahoo-finance-financials/
 - Documentation: https://dataguru.cc/documentation/yahoo-finance-financials/
 
@@ -630,7 +630,7 @@ Scrape valuation and fundamental metrics from Yahoo Finance including market cap
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yahoo-finance/valuation`
 - Price: $0.0009 per successful request ($0.90 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/yahoo-finance-valuation/
 - Documentation: https://dataguru.cc/documentation/yahoo-finance-valuation/
 
